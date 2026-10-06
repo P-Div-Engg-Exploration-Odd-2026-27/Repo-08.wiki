@@ -8,5 +8,7 @@
 ## 5.3 PRODUCT ARCHITECTURE
 
 ## 5.4 FUNCTION CLUSTERING
+<img width="1600" height="1200" alt="996ecc59-347e-455b-88b2-b9002b70b9d0" src="https://github.com/user-attachments/assets/a5180170-5513-4e5a-aff9-99261d314dfb" />
+
 
 ## 5.5 INTERACTION BETWEEN SUB SYSTEM
