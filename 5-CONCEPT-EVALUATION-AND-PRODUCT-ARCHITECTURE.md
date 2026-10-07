@@ -12,7 +12,7 @@
 <img width="362" height="155" alt="Screenshot 2026-10-07 185703" src="https://github.com/user-attachments/assets/46fbd4bf-460d-4ea9-bf49-55314fb9d586" />
 
 
-<img width="1473" height="598" alt="Screenshot 2026-10-07 185923" src="https://github.com/user-attachments/assets/7cc07b62-3d9f-4510-810b-106d1213c85a" />
+
 
 
 ## 5.4 FUNCTION CLUSTERING
