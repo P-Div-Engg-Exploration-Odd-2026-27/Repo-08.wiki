@@ -3,8 +3,9 @@
 <img width="993" height="275" alt="Screenshot 2026-10-07 194839" src="https://github.com/user-attachments/assets/debbc8c1-f5e7-4b45-87d7-f5e5d41e70c5" />
 
 ## 5.1 JUSTIFICATION FOR SCORE GIVEN
+<img width="1200" height="1600" alt="628f303a-5e56-4395-b451-20693527541e" src="https://github.com/user-attachments/assets/9a41b00e-b66b-489d-abc6-5a9911363a99" />
 
-<img width="887" height="677" alt="Screenshot 2026-10-07 195413" src="https://github.com/user-attachments/assets/d69a4831-a3f2-4edc-ac25-1f5c6f3bf5a7" />
+
 
 
 ##  5.2 SELECTED DESIGN
