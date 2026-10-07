@@ -4,6 +4,9 @@
 
 ## 5.1 JUSTIFICATION FOR SCORE GIVEN
 
+<img width="887" height="677" alt="Screenshot 2026-10-07 195413" src="https://github.com/user-attachments/assets/d69a4831-a3f2-4edc-ac25-1f5c6f3bf5a7" />
+
+
 ##  5.2 SELECTED DESIGN
 <img width="1200" height="1600" alt="27865d83-74a5-4780-97a6-461a45e3edae" src="https://github.com/user-attachments/assets/b73df188-be49-479c-8827-7fbbf2dc4e6a" />
 
