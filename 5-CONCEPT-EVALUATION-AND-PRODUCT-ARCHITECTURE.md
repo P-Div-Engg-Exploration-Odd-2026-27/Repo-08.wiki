@@ -4,6 +4,8 @@
 ## 5.1 JUSTIFICATION FOR SCORE GIVEN
 
 ##  5.2 SELECTED DESIGN
+<img width="1200" height="1600" alt="27865d83-74a5-4780-97a6-461a45e3edae" src="https://github.com/user-attachments/assets/b73df188-be49-479c-8827-7fbbf2dc4e6a" />
+
 
 ## 5.3 PRODUCT ARCHITECTURE
 <img width="1600" height="1200" alt="996ecc59-347e-455b-88b2-b9002b70b9d0" src="https://github.com/user-attachments/assets/a5180170-5513-4e5a-aff9-99261d314dfb" />
