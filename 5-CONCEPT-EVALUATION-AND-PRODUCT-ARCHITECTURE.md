@@ -37,4 +37,4 @@
 
 ## 5.5 INTERACTION BETWEEN SUB SYSTEM
 
-<img width="590" height="558" alt="Screenshot 2026-10-07 190529" src="https://github.com/user-attachments/assets/05bcc3bb-d806-4620-bc81-5574e9ec2ac0" />
+<img width="587" height="502" alt="image" src="https://github.com/user-attachments/assets/0175ae2a-ab2c-4a41-ad08-cbc1cc508011" />
