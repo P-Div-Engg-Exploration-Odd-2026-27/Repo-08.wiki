@@ -10,7 +10,8 @@
 
 
 ##  5.2 SELECTED DESIGN
-<img width="1200" height="1600" alt="27865d83-74a5-4780-97a6-461a45e3edae" src="https://github.com/user-attachments/assets/b73df188-be49-479c-8827-7fbbf2dc4e6a" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/4cdfb61c-6b93-4ceb-8b6d-c3dabc8ebf4f" />
+
 
 
 ## 5.3 PRODUCT ARCHITECTURE
