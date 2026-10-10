@@ -22,7 +22,8 @@
 <img width="327" height="145" alt="image" src="https://github.com/user-attachments/assets/f25ebfc8-0a32-407e-ba7d-aa4ae09de151" />
 
 
-<img width="1490" height="612" alt="Screenshot 2026-10-07 190441" src="https://github.com/user-attachments/assets/f7cbbc13-1958-4d9e-a68a-1becb8ee11f7" />
+<img width="1522" height="552" alt="image" src="https://github.com/user-attachments/assets/029d4b25-6120-481a-8127-451b4e49143d" />
+
 
 
 
